@@ -1,77 +1,139 @@
-# CloudCoffeeStudy — Portal de estudos Azure x AWS
+# ☕ CloudCoffeeStudy
 
-Site estático (HTML + CSS + JavaScript puro, sem dependências) para apoiar a preparação
-das certificações de nuvem da Microsoft (Azure) e da Amazon (AWS).
+> Portal de estudos para certificações de nuvem **Azure** e **AWS** — criado sem fins lucrativos, apenas para aprendizado e apoio à comunidade.
 
-O tema visual usa as cores das duas plataformas: azul Azure (`#0078D4`) e laranja
-AWS (`#FF9900`) sobre o azul-escuro Squid Ink (`#232F3E`).
+🔗 **Site online:** [alexandrekapete.github.io/CloudCoffeeStudy](https://alexandrekapete.github.io/CloudCoffeeStudy)
 
-## Como abrir
+---
 
-1. Dê duplo clique em `index.html`, ou
-2. Sirva a pasta com qualquer servidor estático, por exemplo:
+## 📋 Sobre o projeto
 
-```powershell
+O **CloudCoffeeStudy** é um site estático (HTML + CSS + JavaScript puro, sem dependências externas) criado para ajudar quem está se preparando para as certificações de nuvem da Microsoft Azure e da Amazon AWS.
+
+O tema visual usa as cores oficiais das duas plataformas:
+- **Azure:** azul `#0078D4`
+- **AWS:** laranja `#FF9900`
+- **Fundo:** Squid Ink `#232F3E`
+
+---
+
+## 🚀 Funcionalidades
+
+| Funcionalidade | Descrição |
+|---|---|
+| ☁️ **Azure x AWS** | Tabela comparativa das duas plataformas com dicas de escolha |
+| 🏆 **Certificações** | Cards de AZ-900, AZ-104, AZ-204, AZ-305, CLF-C02 e SAA-C03 com domínios oficiais |
+| 🔍 **Serviços equivalentes** | 49 pares Azure ↔ AWS pesquisáveis por nome e categoria |
+| 🗺️ **Trilha de estudo** | Rota sugerida do zero ao nível expert nas duas nuvens |
+| 🧠 **Quiz** | 12 questões no estilo dos exames com correção e explicação |
+| 👤 **Login** | Google OAuth + conta local com progresso salvo por usuário |
+| 📊 **Progresso** | Marque domínios estudados por certificação, salvo por conta |
+
+---
+
+## 🗂️ Estrutura do projeto
+
+```
+CloudCoffeeStudy/
+│
+├── index.html          # Página principal com todas as seções
+├── 404.html            # Página de erro personalizada
+├── README.md           # Este arquivo
+├── .gitignore          # Arquivos ignorados pelo Git
+│
+├── css/
+│   └── styles.css      # Tema escuro com cores Azure + AWS
+│
+└── js/
+    ├── data.js         # Certificações, serviços equivalentes e questões do quiz
+    ├── auth.js         # Login: Google OAuth + conta local com hash SHA-256
+    └── app.js          # Renderização, filtros, progresso por conta e quiz
+```
+
+---
+
+## 🎓 Certificações cobertas
+
+### Microsoft Azure
+| Código | Nome | Nível |
+|---|---|---|
+| AZ-900 | Azure Fundamentals | Fundamental |
+| AZ-104 | Azure Administrator Associate | Associate |
+| AZ-204 | Azure Developer Associate | Associate |
+| AZ-305 | Azure Solutions Architect Expert | Expert |
+
+### Amazon AWS
+| Código | Nome | Nível |
+|---|---|---|
+| CLF-C02 | Cloud Practitioner | Fundamental |
+| SAA-C03 | Solutions Architect Associate | Associate |
+
+---
+
+## 🔐 Login e autenticação
+
+O site suporta dois modos de login:
+
+1. **Google OAuth** — usa o Google Identity Services (GSI). Para ativar com sua própria conta Google Cloud, troque a constante `GOOGLE_CLIENT_ID` em `js/auth.js` pelo Client ID do seu projeto no [Google Cloud Console](https://console.cloud.google.com/).
+
+2. **Conta local** — e-mail e senha armazenados com hash SHA-256 + sal aleatório no `localStorage` do navegador.
+
+> ⚠️ Sem backend, o login é uma camada de organização local. Para autenticação real em produção, use Supabase, Firebase Auth ou Auth0.
+
+---
+
+## 🖥️ Como rodar localmente
+
+```bash
+# Clone o repositório
+git clone https://github.com/alexandrekapete/CloudCoffeeStudy.git
+cd CloudCoffeeStudy
+
+# Abra direto no navegador
+start index.html
+
+# Ou sirva com Python
 python -m http.server 8080
-# ou
+
+# Ou com Node.js
 npx serve .
 ```
 
-Depois acesse `http://localhost:8080`.
+---
 
-## Login e contas
+## 🌐 GitHub Pages
 
-O CloudCoffeeStudy tem um fluxo de login local: o botão "Entrar" no cabeçalho (ou o
-botão "Entrar / criar conta" da página inicial) abre um modal com as opções de entrar
-ou criar conta (nome, e-mail e senha). As contas ficam salvas apenas neste navegador,
-em `localStorage`, e a senha é guardada como hash SHA-256 com sal aleatório, nunca em
-texto puro. Quando você está logado:
+O site está publicado via GitHub Pages. Para ativar no seu fork:
 
-- o cabeçalho mostra seu nome e um botão "Sair";
-- o progresso de domínios estudados passa a ser salvo **por conta** (cada usuário tem
-  seu próprio histórico);
-- o quiz reinicia para a sessão do usuário atual.
+1. Vá em **Settings → Pages**
+2. Em **Branch** selecione `main` e pasta `/root`
+3. Clique **Save**
+4. Em 1-2 minutos o site estará em `https://SEU_USUARIO.github.io/CloudCoffeeStudy`
 
-Ao abrir a primeira vez nesta versão, contas, sessão e progresso salvos pela versão
-anterior (CloudCafe) são migrados automaticamente para as novas chaves.
+---
 
-Importante: sem backend, esse login é uma camada de organização/privacidade local, não
-segurança real contra quem tiver acesso ao navegador. Para autenticação de verdade em
-um site publicado, seria necessário um servidor (por exemplo com Supabase, Firebase
-Auth ou um backend próprio).
+## 📚 Fontes oficiais
 
-O site continua totalmente utilizável sem entrar: nesse modo o progresso é salvo na
-chave de convidado.
+- [Microsoft Learn — Credenciais](https://learn.microsoft.com/pt-br/credentials/)
+- [AWS Certification](https://aws.amazon.com/certification/)
+- [AZ-900 Study Guide](https://aka.ms/AZ900-StudyGuide)
+- [AZ-104 Study Guide](https://aka.ms/AZ104-StudyGuide)
+- [Cloud Practitioner CLF-C02](https://aws.amazon.com/certification/certified-cloud-practitioner/)
+- [Solutions Architect SAA-C03](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
 
-## Seções
+> Os percentuais de peso dos domínios podem mudar entre versões dos exames. Confirme sempre nas páginas oficiais antes de agendar.
 
-- **Início** — visão geral do portal e acesso rápido ao login.
-- **Azure x AWS** — tabela comparativa das duas plataformas e dicas de escolha.
-- **Certificações** — cards de AZ-900, AZ-104, AZ-204, AZ-305, CLF-C02 (Cloud
-  Practitioner) e SAA-C03, com os domínios oficiais de cada exame, link para a página
-  oficial e caixas de progresso salvas por usuário.
-- **Serviços equivalentes** — tabela pesquisável com 49 pares Azure ↔ AWS por
-  categoria (computação, rede, banco de dados, segurança, análise etc.).
-- **Trilha de estudo** — rota sugerida do zero ao nível avançado nas duas nuvens.
-- **Quiz** — 12 questões no estilo dos exames, com correção e explicação.
+---
 
-## Estrutura
+## ⚖️ Licença e aviso
 
-```
-index.html        markup, seções e modal de login
-css/styles.css    layout, tema Azure/AWS e estilos de autenticação
-js/data.js        dados: certificações, mapeamento de serviços e questões
-js/auth.js        contas locais, sessão, migração de dados e interface de login
-js/app.js         renderização, filtros, progresso por conta e quiz
-```
+Este projeto foi criado **sem fins lucrativos**, apenas para fins de **aprendizado** e apoio à comunidade de estudantes de certificações em nuvem.
 
-Para atualizar o conteúdo, edite `js/data.js`: as listas `CERTIFICATIONS`,
-`SERVICES` e `QUIZ_BANK` alimentam as seções correspondentes.
+Nenhum conteúdo deste site substitui a documentação oficial da Microsoft ou da Amazon. Azure e AWS são marcas registradas de seus respectivos proprietários.
 
-## Fontes dos dados
+---
 
-- Microsoft Learn — páginas oficiais de credenciais (AZ-900, AZ-104, AZ-204, AZ-305).
-- AWS Certification — páginas oficiais dos exames (Cloud Practitioner CLF-C02,
-  Solutions Architect Associate SAA-C03).
-- Percentuais de peso dos domínios são faixas publicadas pelos fornecedores e podem
-  mudar entre versões do exame; sempre confirme na página oficial antes de agendar.
+<div align="center">
+  <strong>☕ Feito com café e vontade de aprender</strong><br/>
+  <a href="https://github.com/alexandrekapete">@alexandrekapete</a>
+</div>

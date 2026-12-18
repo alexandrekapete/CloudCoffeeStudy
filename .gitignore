@@ -1,0 +1,19 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Node (caso instale dependências futuramente)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Build
+dist/
+build/

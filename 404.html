@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página não encontrada | CloudCoffeeStudy</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .notfound {
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 16px;
+      padding: 40px 20px;
+    }
+    .notfound-code {
+      font-size: clamp(5rem, 20vw, 9rem);
+      font-weight: 900;
+      line-height: 1;
+      background: linear-gradient(135deg, #0078d4, #ff9900);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .notfound h1 { margin: 0; font-size: 1.6rem; }
+    .notfound p  { color: #9fb0ca; max-width: 420px; }
+    .notfound-actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">☕</span>
+        <span>Cloud<span class="brand-accent">CoffeeStudy</span></span>
+      </a>
+    </div>
+  </header>
+  <main>
+    <div class="notfound">
+      <div class="notfound-code">404</div>
+      <h1>Página não encontrada</h1>
+      <p>A página que você procura não existe ou foi movida. Volte para o início e continue estudando!</p>
+      <div class="notfound-actions">
+        <a href="index.html" class="btn btn-primary">Ir para o início</a>
+        <a href="index.html#quiz" class="btn btn-ghost">Fazer o quiz</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>☕ <strong>CloudCoffeeStudy</strong> — criado sem fins lucrativos, apenas para aprendizado.</p>
+    </div>
+  </footer>
+</body>
+</html>
