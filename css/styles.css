@@ -783,8 +783,131 @@ th.col-aws   { color: var(--aws); }
 }
 
 /* ===================================================================
-   FOOTER
+   MELHORIAS GERAIS
    =================================================================== */
+
+/* ---------- Dark / Light theme ---------- */
+[data-theme="light"] {
+  --bg:         #f0f4fb;
+  --bg-alt:     #e4eaf5;
+  --card:       #ffffff;
+  --card-hover: #f5f8ff;
+  --card-border:#c8d4e8;
+  --card-border2:#b0c0d8;
+  --squid:      #1a2740;
+  --text:       #0d1526;
+  --text-sec:   #2d3f5c;
+  --muted:      #5a7090;
+  --muted-light:#4a6080;
+}
+[data-theme="light"] .site-header { background: rgba(240,244,251,0.92); }
+[data-theme="light"] .data-table  { background: #fff; }
+[data-theme="light"] .data-table thead th { background: #1a2740; color: #fff; }
+[data-theme="light"] .quiz-option { background: #f5f8ff; }
+[data-theme="light"] #service-search,
+[data-theme="light"] #service-category { background: #fff; color: #0d1526; }
+[data-theme="light"] .auth-form input { background: #f0f4fb; color: #0d1526; }
+[data-theme="light"] .modal         { background: #fff; }
+
+.btn-icon {
+  background: none; border: 1px solid var(--card-border2);
+  color: var(--text); border-radius: var(--radius-sm);
+  width: 36px; height: 36px; font-size: 1rem; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: border-color var(--transition), background var(--transition);
+}
+.btn-icon:hover { background: var(--card); border-color: var(--muted); }
+
+/* ---------- Scroll to top ---------- */
+.scroll-top-btn {
+  position: fixed; bottom: 28px; right: 28px; z-index: 90;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--azure), var(--aws));
+  color: #fff; border: none; font-size: 1.1rem; font-weight: 800;
+  cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  opacity: 0; transform: translateY(16px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  display: flex; align-items: center; justify-content: center;
+}
+.scroll-top-btn.visible { opacity: 1; transform: translateY(0); }
+.scroll-top-btn:hover { filter: brightness(1.1); transform: translateY(-2px); }
+
+/* ---------- Toast ---------- */
+.toast {
+  position: fixed; bottom: 80px; right: 28px; z-index: 999;
+  padding: 12px 20px; border-radius: var(--radius-sm);
+  font-size: 0.88rem; font-weight: 600;
+  background: var(--card); border: 1px solid var(--card-border2);
+  color: var(--text); box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+  opacity: 0; transform: translateY(12px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  max-width: 300px;
+}
+.toast-show { opacity: 1; transform: translateY(0); }
+.toast-ok  { border-left: 3px solid var(--ok); }
+.toast-err { border-left: 3px solid var(--err); }
+
+/* ---------- Animações de entrada ---------- */
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.4s ease, transform 0.4s ease; }
+.revealed { opacity: 1; transform: translateY(0); }
+
+/* ---------- Skeleton ---------- */
+.skeleton-card { pointer-events: none; }
+.sk { border-radius: 6px; background: linear-gradient(90deg, var(--card-border) 25%, var(--card-hover) 50%, var(--card-border) 75%); background-size: 200% 100%; animation: shimmer 1.4s infinite; }
+.sk-title { height: 20px; width: 60%; margin-bottom: 12px; }
+.sk-line  { height: 14px; width: 100%; margin-bottom: 8px; }
+.sk-short { width: 70%; }
+@keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+
+/* ---------- Percentual no card ---------- */
+.cert-pct-label { font-size: 0.75rem; color: var(--muted); text-align: right; margin-top: -8px; }
+
+/* ---------- Search global ---------- */
+.global-search-wrap { position: relative; }
+#global-search {
+  background: var(--card); color: var(--text);
+  border: 1px solid var(--card-border2); border-radius: var(--radius-sm);
+  padding: 7px 12px; font-size: 0.85rem; font-family: inherit;
+  width: 180px; transition: width 0.2s ease, border-color var(--transition);
+}
+#global-search:focus { outline: none; border-color: var(--azure); width: 240px; box-shadow: 0 0 0 3px var(--azure-glow); }
+#global-search::placeholder { color: var(--muted); }
+.global-results {
+  position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 200;
+  background: var(--card); border: 1px solid var(--card-border2);
+  border-radius: var(--radius-sm); overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4); min-width: 280px;
+}
+.gr-item {
+  display: block; padding: 10px 14px; font-size: 0.84rem; color: var(--text-sec);
+  text-decoration: none; border-bottom: 1px solid var(--card-border);
+  transition: background var(--transition);
+}
+.gr-item:last-child { border-bottom: none; }
+.gr-item:hover { background: var(--card-hover); color: var(--text); }
+.gr-cert    { border-left: 3px solid var(--azure-light); }
+.gr-service { border-left: 3px solid var(--aws); }
+.gr-quiz    { border-left: 3px solid var(--ok); }
+.gr-domain  { border-left: 3px solid var(--muted); }
+
+@media (max-width: 900px) { #global-search { width: 140px; } #global-search:focus { width: 180px; } }
+
+/* ---------- Quiz melhorias ---------- */
+.quiz-filter-bar {
+  display: flex; align-items: center; gap: 10px;
+  margin-bottom: 18px; font-size: 0.85rem; color: var(--muted);
+}
+.quiz-filter-bar select {
+  background: var(--bg-alt); color: var(--text);
+  border: 1px solid var(--card-border2); border-radius: var(--radius-sm);
+  padding: 6px 12px; font-size: 0.85rem; font-family: inherit; cursor: pointer;
+}
+.quiz-final { text-align: center; padding: 12px 0; }
+.quiz-final-score { font-size: 4rem; font-weight: 900; letter-spacing: -0.04em; line-height: 1; margin-bottom: 8px; }
+.quiz-history { margin-top: 20px; text-align: left; padding: 14px; background: var(--bg-alt); border-radius: var(--radius-sm); font-size: 0.84rem; }
+.hist-list { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.hist-item { color: var(--muted-light); }
+.hist-item strong { color: var(--text); }
 .site-footer {
   background: var(--squid);
   border-top: 1px solid rgba(255,255,255,0.08);

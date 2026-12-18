@@ -29,6 +29,11 @@
         <a href="#quiz">Quiz</a>
       </nav>
       <div class="header-actions">
+        <div class="global-search-wrap">
+          <input type="search" id="global-search" placeholder="🔍 Buscar…" autocomplete="off" aria-label="Busca global" />
+          <div class="global-results" id="global-results" hidden></div>
+        </div>
+        <button class="btn-icon" id="theme-toggle" aria-label="Alternar tema" title="Alternar tema claro/escuro">☀️</button>
         <div class="auth-area" id="auth-area"></div>
         <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
       </div>
@@ -293,10 +298,19 @@
               <div class="quiz-progress-wrap">
                 <div class="quiz-progress-label" id="quiz-progress-text">Pergunta 1 de 12</div>
                 <div class="quiz-progress-track">
-                  <div class="quiz-progress-fill" id="quiz-progress-fill" style="width:8%"></div>
+                  <div class="quiz-progress-fill" id="quiz-progress-fill" style="width:4%"></div>
                 </div>
               </div>
               <div class="quiz-score-badge" id="quiz-score-text">Acertos: 0</div>
+            </div>
+            <div class="quiz-filter-bar">
+              <label for="quiz-filter">Filtrar por:</label>
+              <select id="quiz-filter">
+                <option value="all">Todas as certificações</option>
+                <option value="azure">Azure</option>
+                <option value="aws">AWS</option>
+                <option value="geral">Nuvem Geral</option>
+              </select>
             </div>
             <div id="quiz-body"></div>
             <div class="quiz-actions">
