@@ -341,62 +341,96 @@
 
   <!-- =================== MODAL DE LOGIN =================== -->
   <div class="modal-overlay" id="auth-modal" hidden>
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="auth-title">
-      <button type="button" class="modal-close" id="auth-close" aria-label="Fechar">✕</button>
+    <div class="modal modal-split" role="dialog" aria-modal="true" aria-labelledby="auth-title">
 
-      <div class="modal-brand">
-        <span class="modal-brand-icon">☕</span>
-        <span class="modal-brand-name">Cloud<strong>CoffeeStudy</strong></span>
-      </div>
-      <h2 id="auth-title">Acesse sua conta</h2>
-      <p class="modal-sub">Entre para salvar seu progresso de estudos por usuário. O site funciona sem login também.</p>
-
-      <div class="social-login">
-        <!-- Google: botão real renderizado pelo SDK GSI -->
-        <div id="google-signin-btn" class="google-btn-container"></div>
-
-        <!-- LinkedIn -->
-        <a class="btn-social btn-social-linkedin"
-           href="https://www.linkedin.com/in/alexandre-kapete-tech/" target="_blank" rel="noopener">
-          <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path fill="#fff" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-          </svg>
-          Continuar com LinkedIn
-          <span class="social-badge">↗ abre LinkedIn</span>
-        </a>
-      </div>
-
-      <div class="auth-divider"><span>ou entre com e-mail</span></div>
-
-      <div class="auth-tabs">
-        <button type="button" class="tab active" data-auth-tab="login">Entrar</button>
-        <button type="button" class="tab" data-auth-tab="register">Criar conta</button>
+      <!-- Lado esquerdo: visual natalino/temático -->
+      <div class="modal-visual">
+        <div class="modal-visual-content">
+          <div class="modal-visual-stars" aria-hidden="true">
+            <span class="star s1">✦</span>
+            <span class="star s2">✦</span>
+            <span class="star s3">✦</span>
+            <span class="star s4">✦</span>
+            <span class="star s5">✦</span>
+            <span class="star s6">❄</span>
+            <span class="star s7">❄</span>
+          </div>
+          <div class="modal-visual-logo">☕</div>
+          <h3 class="modal-visual-title">Cloud<br><span>CoffeeStudy</span></h3>
+          <p class="modal-visual-desc">Prepare-se para as certificações<br><strong>Azure</strong> &amp; <strong>AWS</strong></p>
+          <div class="modal-visual-certs">
+            <span>AZ-900</span>
+            <span>AZ-104</span>
+            <span>CLF-C02</span>
+            <span>SAA-C03</span>
+            <span>DVA-C03</span>
+          </div>
+          <div class="modal-visual-footer">
+            ☕ Gratuito · Sem fins lucrativos
+          </div>
+        </div>
       </div>
 
-      <form id="auth-form-login" class="auth-form" novalidate>
-        <label>E-mail
-          <input type="email" id="login-email" placeholder="voce@email.com" autocomplete="username" required />
-        </label>
-        <label>Senha
-          <input type="password" id="login-pass" placeholder="••••••••" autocomplete="current-password" required />
-        </label>
-        <button type="submit" class="btn btn-primary btn-block">Entrar na conta</button>
-        <p class="auth-error" id="login-error" hidden></p>
-      </form>
+      <!-- Lado direito: formulário -->
+      <div class="modal-form-side">
+        <button type="button" class="modal-close" id="auth-close" aria-label="Fechar">✕</button>
 
-      <form id="auth-form-register" class="auth-form" hidden novalidate>
-        <label>Nome completo
-          <input type="text" id="reg-name" placeholder="Seu nome" required />
-        </label>
-        <label>E-mail
-          <input type="email" id="reg-email" placeholder="voce@email.com" autocomplete="username" required />
-        </label>
-        <label>Senha (mínimo 4 caracteres)
-          <input type="password" id="reg-pass" placeholder="••••••••" autocomplete="new-password" required />
-        </label>
-        <button type="submit" class="btn btn-primary btn-block">Criar minha conta</button>
-        <p class="auth-error" id="register-error" hidden></p>
-      </form>
+        <div class="modal-brand">
+          <span class="modal-brand-icon">☕</span>
+          <span class="modal-brand-name">Cloud<strong>CoffeeStudy</strong></span>
+        </div>
+        <h2 id="auth-title">Bem-vindo! 👋</h2>
+        <p class="modal-sub">Entre para salvar seu progresso por conta.</p>
+
+        <div class="social-login">
+          <div id="google-signin-btn" class="google-btn-container"></div>
+          <a class="btn-social btn-social-linkedin"
+             href="https://www.linkedin.com/in/alexandre-kapete-tech/" target="_blank" rel="noopener">
+            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#fff" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+            Continuar com LinkedIn
+          </a>
+        </div>
+
+        <div class="auth-divider"><span>ou entre com e-mail</span></div>
+
+        <div class="auth-tabs">
+          <button type="button" class="tab active" data-auth-tab="login">Entrar</button>
+          <button type="button" class="tab" data-auth-tab="register">Criar conta</button>
+        </div>
+
+        <form id="auth-form-login" class="auth-form" novalidate>
+          <label>E-mail
+            <input type="email" id="login-email" placeholder="voce@email.com" autocomplete="username" required />
+          </label>
+          <label>Senha
+            <input type="password" id="login-pass" placeholder="••••••••" autocomplete="current-password" required />
+          </label>
+          <button type="submit" class="btn btn-primary btn-block">Entrar na conta</button>
+          <p class="auth-error" id="login-error" hidden></p>
+        </form>
+
+        <form id="auth-form-register" class="auth-form" hidden novalidate>
+          <label>Nome completo
+            <input type="text" id="reg-name" placeholder="Seu nome" required />
+          </label>
+          <label>E-mail
+            <input type="email" id="reg-email" placeholder="voce@email.com" autocomplete="username" required />
+          </label>
+          <label>Senha (mínimo 4 caracteres)
+            <input type="password" id="reg-pass" placeholder="••••••••" autocomplete="new-password" required />
+          </label>
+          <button type="submit" class="btn btn-primary btn-block">Criar minha conta</button>
+          <p class="auth-error" id="register-error" hidden></p>
+        </form>
+
+        <p class="auth-note">
+          🔒 Google usa OAuth real. Conta local salva dados apenas neste navegador.
+        </p>
+      </div>
+    </div>
+  </div>
 
       <p class="auth-note">
         🔒 Google usa OAuth real. LinkedIn abre a página de login do LinkedIn.

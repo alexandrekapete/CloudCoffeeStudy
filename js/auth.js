@@ -219,16 +219,28 @@
     const area = authArea();
     if (!area) return;
     if (currentUser) {
+      const initials = currentUser.name.split(/\s+/).map(p => p[0]).slice(0,2).join("").toUpperCase();
+      const avatar = currentUser.picture
+        ? `<img class="user-avatar user-avatar-img" src="${currentUser.picture}" alt="${currentUser.name}" referrerpolicy="no-referrer" />`
+        : `<span class="user-avatar">${initials}</span>`;
+      const badge = currentUser.provider === "google"
+        ? `<span class="provider-badge provider-google">Google</span>`
+        : `<span class="provider-badge provider-local">Local</span>`;
+      const emailShort = currentUser.email.length > 20
+        ? currentUser.email.slice(0,18) + "…" : currentUser.email;
+
       area.innerHTML = `
         <span class="user-chip" title="${currentUser.email}">
-          ${avatarHtml(currentUser)}
-          <span class="user-name">${currentUser.name}</span>
-          ${providerBadge(currentUser.provider)}
+          ${avatar}
+          <span class="user-info">
+            <span class="user-name">${currentUser.name}</span>
+            <span class="user-email-short">${emailShort}</span>
+          </span>
+          ${badge}
         </span>
         <button type="button" class="btn btn-ghost btn-small" id="logout-btn">Sair</button>
       `;
-      document.getElementById("logout-btn")
-        ?.addEventListener("click", () => Auth.logout());
+      document.getElementById("logout-btn")?.addEventListener("click", () => Auth.logout());
     } else {
       area.innerHTML = `
         <button type="button" class="btn btn-primary btn-small" data-open-auth>Entrar</button>
