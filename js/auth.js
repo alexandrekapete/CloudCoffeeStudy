@@ -326,20 +326,6 @@
         }
       });
 
-    /* Botão do Google em modo demo (sem Client ID real) */
-    document.getElementById("btn-google-demo")
-      ?.addEventListener("click", () => {
-        setSession({
-          email: "demo@google.com",
-          name: "Demo Google",
-          picture: null,
-          provider: "google"
-        });
-        closeModal();
-        document.getElementById("auth-demo-notice") &&
-          (document.getElementById("auth-demo-notice").hidden = false);
-      });
-
     /* Qualquer [data-open-auth] abre o modal */
     document.addEventListener("click", e => {
       if (e.target.closest("[data-open-auth]")) {
