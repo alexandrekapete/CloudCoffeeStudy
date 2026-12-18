@@ -118,7 +118,7 @@ const CERTIFICATIONS = [
     id: "dva",
     provider: "aws",
     level: "associate",
-    code: "DVA-C02",
+    code: "DVA-C03",
     name: "AWS Certified Developer – Associate",
     duration: "130 minutos",
     prereq: "Recomendado Cloud Practitioner",
