@@ -113,6 +113,62 @@ const CERTIFICATIONS = [
       { name: "Projetar arquiteturas de alta performance", weight: "24%" },
       { name: "Projetar arquiteturas otimizadas para custo", weight: "20%" }
     ]
+  },
+  {
+    id: "dva",
+    provider: "aws",
+    level: "associate",
+    code: "DVA-C02",
+    name: "AWS Certified Developer – Associate",
+    duration: "130 minutos",
+    prereq: "Recomendado Cloud Practitioner",
+    description:
+      "Voltada a desenvolvedores que criam, implantam e depuram aplicações na AWS: Lambda, DynamoDB, API Gateway, CodePipeline e muito mais.",
+    link: "https://aws.amazon.com/certification/certified-developer-associate/",
+    domains: [
+      { name: "Desenvolvimento com serviços AWS", weight: "32%" },
+      { name: "Segurança", weight: "26%" },
+      { name: "Implantação (deployment)", weight: "24%" },
+      { name: "Solução de problemas e otimização", weight: "18%" }
+    ]
+  },
+  {
+    id: "soa",
+    provider: "aws",
+    level: "associate",
+    code: "SOA-C02",
+    name: "AWS Certified SysOps Administrator – Associate",
+    duration: "130 minutos",
+    prereq: "Recomendado Cloud Practitioner",
+    description:
+      "Foco em operações: monitoramento, alta disponibilidade, segurança, redes e automação de infraestrutura na AWS.",
+    link: "https://aws.amazon.com/certification/certified-sysops-admin-associate/",
+    domains: [
+      { name: "Monitoramento, logging e remediação", weight: "20%" },
+      { name: "Confiabilidade e continuidade de negócios", weight: "16%" },
+      { name: "Implantação, provisionamento e automação", weight: "18%" },
+      { name: "Segurança e conformidade", weight: "16%" },
+      { name: "Redes e conectividade", weight: "18%" },
+      { name: "Gerenciamento de custos e performance", weight: "12%" }
+    ]
+  },
+  {
+    id: "sap",
+    provider: "aws",
+    level: "professional",
+    code: "SAP-C02",
+    name: "AWS Certified Solutions Architect – Professional",
+    duration: "180 minutos",
+    prereq: "SAA-C03 recomendado",
+    description:
+      "Nível avançado: arquiteturas complexas, estratégias multi-conta, migrações e otimização de custos em grande escala.",
+    link: "https://aws.amazon.com/certification/certified-solutions-architect-professional/",
+    domains: [
+      { name: "Projeto para complexidade organizacional", weight: "26%" },
+      { name: "Projeto para novas soluções", weight: "29%" },
+      { name: "Migração de cargas de trabalho existentes", weight: "25%" },
+      { name: "Otimização de custo e performance", weight: "20%" }
+    ]
   }
 ];
 
