@@ -219,8 +219,12 @@
     quizRestart.hidden = true;
 
     const q = questions[current];
+    const pct = Math.round(((current) / questions.length) * 100);
     quizProgressText.textContent = `Pergunta ${current + 1} de ${questions.length}`;
     quizScoreText.textContent = `Acertos: ${score}`;
+
+    const fill = document.getElementById("quiz-progress-fill");
+    if (fill) fill.style.width = Math.max(pct, 4) + "%";
 
     const letters = ["A", "B", "C", "D"];
     quizBody.innerHTML = `

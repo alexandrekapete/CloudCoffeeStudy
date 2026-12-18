@@ -3,241 +3,341 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CloudCoffeeStudy | Certificações Azure x AWS</title>
-  <meta name="description" content="CloudCoffeeStudy: portal de estudos para certificações de nuvem. Compare Azure e AWS, acompanhe trilhas de certificação, veja serviços equivalentes e treine com um quiz — com conta e progresso por usuário." />
+  <title>CloudCoffeeStudy | Portal de Certificações Azure &amp; AWS</title>
+  <meta name="description" content="Prepare-se para as certificações Azure e AWS com domínios oficiais dos exames, tabela de serviços equivalentes, trilha de estudos e quiz interativo. Gratuito e sem fins lucrativos." />
+  <meta property="og:title" content="CloudCoffeeStudy | Portal de Certificações Azure & AWS" />
+  <meta property="og:description" content="Portal gratuito de estudos para certificações de nuvem Azure e AWS." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alexandrekapete.github.io/CloudCoffeeStudy/" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+
+  <!-- =================== HEADER =================== -->
   <header class="site-header">
-    <div class="wrap header-inner">
+    <div class="header-inner">
       <a class="brand" href="#inicio">
         <span class="brand-mark">☕</span>
         <span>Cloud<span class="brand-accent">CoffeeStudy</span></span>
       </a>
-      <nav class="main-nav" id="main-nav">
-        <a href="#inicio">Início</a>
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
         <a href="#comparativo">Azure x AWS</a>
         <a href="#certificacoes">Certificações</a>
-        <a href="#servicos">Serviços equivalentes</a>
-        <a href="#trilha">Trilha de estudo</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#trilha">Trilha</a>
         <a href="#quiz">Quiz</a>
       </nav>
       <div class="header-actions">
         <div class="auth-area" id="auth-area"></div>
-        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- ===================== INÍCIO ===================== -->
+
+    <!-- =================== HERO =================== -->
     <section id="inicio" class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <span class="hero-badge">☕ CloudCoffeeStudy</span>
-          <h1>Prepare-se para as certificações de <span class="azure-word">Azure</span> e <span class="aws-word">AWS</span></h1>
-          <p class="lead">
-            Um portal simples e direto: entenda a diferença entre as duas maiores nuvens do mercado,
-            descubra qual certificação fazer primeiro, compare os serviços equivalentes de cada
-            plataforma e treine com um quiz de simulado.
+          <div class="hero-eyebrow">
+            <span class="eyebrow-dot"></span>
+            Portal gratuito de estudos · 2025
+          </div>
+          <h1>Prepare-se para<br>
+            <span class="azure-word">Azure</span> &amp;
+            <span class="aws-word">AWS</span>
+          </h1>
+          <p class="hero-lead">
+            Domínios oficiais dos exames, 49 serviços equivalentes em uma tabela pesquisável,
+            trilhas do zero ao expert e um quiz no estilo dos exames reais.
+            Tudo gratuito, sem fins lucrativos.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#certificacoes">Ver certificações</a>
-            <a class="btn btn-ghost" href="#quiz">Fazer o quiz</a>
-            <button type="button" class="btn btn-accent" data-open-auth>Entrar / criar conta</button>
+            <a class="btn btn-primary" href="#certificacoes">
+              <span>🏆</span> Ver certificações
+            </a>
+            <a class="btn btn-accent" href="#quiz">
+              <span>🧠</span> Fazer o quiz
+            </a>
+            <button type="button" class="btn btn-ghost" data-open-auth>
+              <span>👤</span> Entrar
+            </button>
           </div>
-          <ul class="hero-facts">
-            <li><strong>6 certificações</strong> mapeadas com domínios oficiais dos exames</li>
-            <li><strong>45+ serviços</strong> equivalentes Azure ↔ AWS em uma tabela pesquisável</li>
-            <li><strong>Quiz</strong> com pontuação e explicação das respostas</li>
-            <li><strong>Login</strong> com conta local e progresso salvo por usuário</li>
-          </ul>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="hero-stat-num">6</span>
+              <span class="hero-stat-label">Certificações</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">49</span>
+              <span class="hero-stat-label">Serviços mapeados</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">12</span>
+              <span class="hero-stat-label">Questões do quiz</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">100%</span>
+              <span class="hero-stat-label">Gratuito</span>
+            </div>
+          </div>
         </div>
-        <div class="hero-card" aria-hidden="true">
+
+        <div class="hero-visual">
           <div class="vs-card">
             <div class="vs-side vs-azure">
               <span class="vs-logo">Azure</span>
-              <span class="vs-sub">Microsoft</span>
+              <span class="vs-company">Microsoft</span>
+              <span class="vs-cert">AZ-900 · AZ-104 · AZ-305</span>
             </div>
-            <span class="vs-x">VS</span>
+            <div class="vs-divider">VS</div>
             <div class="vs-side vs-aws">
               <span class="vs-logo">AWS</span>
-              <span class="vs-sub">Amazon</span>
+              <span class="vs-company">Amazon</span>
+              <span class="vs-cert">CLF-C02 · SAA-C03</span>
+            </div>
+          </div>
+          <div class="hero-features">
+            <div class="hero-feature">
+              <span class="feature-icon">📊</span>
+              <span><span class="feature-label">Progresso salvo</span> — marque domínios estudados por certificação</span>
+            </div>
+            <div class="hero-feature">
+              <span class="feature-icon">🔍</span>
+              <span><span class="feature-label">Tabela pesquisável</span> — encontre qualquer serviço equivalente</span>
+            </div>
+            <div class="hero-feature">
+              <span class="feature-icon">🎯</span>
+              <span><span class="feature-label">Quiz com explicações</span> — saiba por que cada resposta é correta</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===================== COMPARATIVO ===================== -->
+    <!-- =================== COMPARATIVO =================== -->
     <section id="comparativo" class="section">
       <div class="wrap">
-        <h2>Azure x AWS: a diferença em poucas palavras</h2>
-        <p class="section-intro">
-          Ambas são plataformas de nuvem: você aluga servidores, armazenamento e serviços pela
-          internet, pagando pelo uso. A diferença está no ecossistema e no perfil de quem as adota.
-        </p>
+        <div class="section-header">
+          <span class="section-tag">☁ Comparativo</span>
+          <h2>Azure x AWS: a diferença essencial</h2>
+          <p class="section-intro">
+            Ambas cobram pelo uso (pay-as-you-go) e rodam no mesmo tipo de infraestrutura.
+            A diferença está no ecossistema, no público e no catálogo de serviços.
+          </p>
+        </div>
+
         <div class="table-scroll">
           <table class="data-table">
             <thead>
-              <tr><th>Ponto</th><th class="col-azure">Azure (Microsoft)</th><th class="col-aws">AWS (Amazon)</th></tr>
+              <tr>
+                <th>Ponto</th>
+                <th class="col-azure">Azure — Microsoft</th>
+                <th class="col-aws">AWS — Amazon</th>
+              </tr>
             </thead>
             <tbody>
-              <tr><td>Empresa</td><td class="col-azure">Microsoft</td><td class="col-aws">Amazon</td></tr>
-              <tr><td>Lançamento</td><td class="col-azure">2010</td><td class="col-aws">2006 (a primeira grande nuvem)</td></tr>
-              <tr><td>Posição de mercado</td><td class="col-azure">Segunda maior, crescendo rápido</td><td class="col-aws">Líder de participação</td></tr>
-              <tr><td>Público típico</td><td class="col-azure">Empresas que já usam Windows, Office e Active Directory</td><td class="col-aws">Startups, empresas de tecnologia e times de desenvolvimento</td></tr>
-              <tr><td>Pontos fortes</td><td class="col-azure">Integração com o mundo Microsoft, híbrido (nuvem + servidores locais), contratos empresariais</td><td class="col-aws">Catálogo gigante de serviços, maturidade e enorme comunidade</td></tr>
-              <tr><td>Cobrança</td><td class="col-azure">Pay-as-you-go, créditos e contratos empresariais</td><td class="col-aws">Pay-as-you-go, Reserved Instances e Savings Plans</td></tr>
-              <tr><td>Ferramenta de infraestrutura como código</td><td class="col-azure">Bicep / ARM</td><td class="col-aws">CloudFormation / CDK</td></tr>
-              <tr><td>Certificação inicial</td><td class="col-azure">AZ-900 (Azure Fundamentals)</td><td class="col-aws">CLF-C02 (Cloud Practitioner)</td></tr>
+              <tr><td>Empresa</td><td class="col-azure">Microsoft</td><td class="col-aws">Amazon Web Services</td></tr>
+              <tr><td>Lançamento</td><td class="col-azure">2010</td><td class="col-aws">2006 (primeira grande nuvem pública)</td></tr>
+              <tr><td>Participação de mercado</td><td class="col-azure">~24% — segunda maior, crescendo</td><td class="col-aws">~32% — líder absoluto</td></tr>
+              <tr><td>Público típico</td><td class="col-azure">Empresas com Windows, Office, Active Directory</td><td class="col-aws">Startups, scale-ups e produtos digitais</td></tr>
+              <tr><td>Ponto forte</td><td class="col-azure">Integração Microsoft e ambientes híbridos</td><td class="col-aws">Maior catálogo de serviços e maturidade</td></tr>
+              <tr><td>Infra como código</td><td class="col-azure">Bicep / ARM Templates</td><td class="col-aws">CloudFormation / CDK</td></tr>
+              <tr><td>Certificação inicial</td><td class="col-azure">AZ-900 — Azure Fundamentals</td><td class="col-aws">CLF-C02 — Cloud Practitioner</td></tr>
+              <tr><td>Plataforma de estudo</td><td class="col-azure">Microsoft Learn (gratuito)</td><td class="col-aws">AWS Skill Builder (plano free)</td></tr>
             </tbody>
           </table>
         </div>
+
         <div class="cards-grid two-col">
           <article class="tip-card tip-azure">
-            <h3>Escolha Azure se…</h3>
+            <h3>✦ Escolha Azure quando…</h3>
             <ul>
-              <li>Sua empresa já usa Windows, SQL Server ou Active Directory.</li>
-              <li>Você quer trabalhar em ambientes corporativos e híbridos.</li>
-              <li>Gosta de estudar com o Microsoft Learn (trilhas gratuitas).</li>
+              <li>Sua empresa já usa Windows Server, SQL Server ou Active Directory.</li>
+              <li>O foco é em ambientes híbridos (nuvem + servidores locais).</li>
+              <li>Você quer estudar com trilhas gratuitas no Microsoft Learn.</li>
+              <li>O contrato corporativo da empresa já inclui créditos Azure.</li>
             </ul>
           </article>
           <article class="tip-card tip-aws">
-            <h3>Escolha AWS se…</h3>
+            <h3>✦ Escolha AWS quando…</h3>
             <ul>
-              <li>Você quer o maior mercado de vagas em startups e produtos digitais.</li>
-              <li>Busca o catálogo de serviços mais amplo e muita comunidade.</li>
-              <li>Você prefere aprender com a Skill Builder da AWS.</li>
+              <li>Você quer o maior mercado de vagas em startups e fintechs.</li>
+              <li>Busca o catálogo mais amplo de serviços gerenciados.</li>
+              <li>O time usa Linux, containers e práticas DevOps intensamente.</li>
+              <li>Você quer praticar em laboratórios com a camada gratuita AWS.</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ===================== CERTIFICAÇÕES ===================== -->
+    <!-- =================== CERTIFICAÇÕES =================== -->
     <section id="certificacoes" class="section alt-bg">
       <div class="wrap">
-        <h2>Certificações: o que cai em cada exame</h2>
-        <p class="section-intro">
-          Os domínios abaixo seguem as páginas oficiais da Microsoft Learn e da AWS. Marque os
-          domínios que você já domina: seu progresso fica salvo neste navegador.
-        </p>
+        <div class="section-header">
+          <span class="section-tag">🏆 Certificações</span>
+          <h2>O que cai em cada exame</h2>
+          <p class="section-intro">
+            Domínios e pesos seguem as páginas oficiais da Microsoft Learn e da AWS.
+            Marque o que já domina: o progresso fica salvo na sua conta.
+          </p>
+        </div>
+
         <div class="filter-bar">
           <button class="chip active" data-cert-filter="all">Todas</button>
           <button class="chip chip-azure" data-cert-filter="azure">Azure</button>
           <button class="chip chip-aws" data-cert-filter="aws">AWS</button>
-          <button class="chip" data-cert-filter="fundamental">Nível Fundamental</button>
-          <button class="chip" data-cert-filter="associate">Nível Associate</button>
+          <button class="chip" data-cert-filter="fundamental">Fundamental</button>
+          <button class="chip" data-cert-filter="associate">Associate</button>
         </div>
-        <div class="cards-grid" id="cert-grid"><!-- renderizado via JS --></div>
+
+        <div class="cards-grid" id="cert-grid"></div>
         <div class="progress-summary" id="cert-progress" role="status"></div>
       </div>
     </section>
 
-    <!-- ===================== SERVIÇOS ===================== -->
+    <!-- =================== SERVIÇOS =================== -->
     <section id="servicos" class="section">
       <div class="wrap">
-        <h2>Serviços equivalentes: Azure ↔ AWS</h2>
-        <p class="section-intro">
-          Uma das perguntas mais frequentes dos exames é "qual serviço faz o papel de X na outra
-          nuvem?". Pesquise por nome ou filtre por categoria.
-        </p>
+        <div class="section-header">
+          <span class="section-tag">🔍 Serviços equivalentes</span>
+          <h2>Azure ↔ AWS: qual serviço faz o quê?</h2>
+          <p class="section-intro">
+            Uma das perguntas mais frequentes nos exames. Pesquise por nome de serviço
+            ou filtre por categoria para encontrar o equivalente.
+          </p>
+        </div>
+
         <div class="service-controls">
-          <input type="search" id="service-search" placeholder="Ex.: Lambda, Blob, VNet, DynamoDB…" aria-label="Pesquisar serviço" />
+          <input type="search" id="service-search"
+                 placeholder="Buscar: Lambda, Blob, VNet, DynamoDB…"
+                 aria-label="Buscar serviço" />
           <select id="service-category" aria-label="Filtrar por categoria">
             <option value="all">Todas as categorias</option>
           </select>
           <span class="result-count" id="service-count"></span>
         </div>
+
         <div class="table-scroll">
           <table class="data-table services-table" id="services-table">
             <thead>
               <tr>
                 <th>Categoria</th>
-                <th class="col-azure">Serviço do Azure</th>
-                <th class="col-aws">Serviço equivalente na AWS</th>
-                <th>Para que serve</th>
+                <th class="col-azure">Serviço Azure</th>
+                <th class="col-aws">Equivalente AWS</th>
+                <th>Finalidade</th>
               </tr>
             </thead>
-            <tbody><!-- renderizado via JS --></tbody>
+            <tbody></tbody>
           </table>
         </div>
         <p class="empty-msg" id="services-empty" hidden>Nenhum serviço encontrado com esse filtro.</p>
       </div>
     </section>
 
-    <!-- ===================== TRILHA ===================== -->
+    <!-- =================== TRILHA =================== -->
     <section id="trilha" class="section alt-bg">
       <div class="wrap">
-        <h2>Trilha recomendada de estudo</h2>
-        <p class="section-intro">Uma ordem sugerida, do zero ao nível avançado, nas duas nuvens.</p>
+        <div class="section-header">
+          <span class="section-tag">🗺 Trilha de estudo</span>
+          <h2>Do zero ao nível expert</h2>
+          <p class="section-intro">
+            Ordem recomendada para maximizar o aproveitamento de cada certificação.
+          </p>
+        </div>
         <div class="tracks">
           <article class="track track-azure">
             <h3>Trilha Azure (Microsoft)</h3>
             <ol class="track-steps">
-              <li><strong>AZ-900</strong> — Azure Fundamentals: conceitos de nuvem, serviços e governança.</li>
-              <li><strong>DP-900 / AI-900</strong> — fundamentos de dados ou de IA, se quiser especializar.</li>
-              <li><strong>AZ-104</strong> — Azure Administrator: administração prática (identidade, rede, storage, VMs).</li>
-              <li><strong>AZ-204</strong> — Developer Associate: desenvolvimento de apps para Azure.</li>
-              <li><strong>AZ-305</strong> — Solutions Architect Expert (exige AZ-104 como pré-requisito).</li>
+              <li><strong>AZ-900</strong> — Azure Fundamentals: conceitos de nuvem, arquitetura e governança. Sem pré-requisito.</li>
+              <li><strong>DP-900 ou AI-900</strong> — fundamentos de dados ou de IA, se quiser especializar antes do associate.</li>
+              <li><strong>AZ-104</strong> — Azure Administrator: identidade, storage, VMs, redes e monitoramento.</li>
+              <li><strong>AZ-204</strong> — Azure Developer: build de apps, APIs e integrações com serviços Azure.</li>
+              <li><strong>AZ-305</strong> — Solutions Architect Expert (exige AZ-104 aprovado).</li>
             </ol>
-            <p class="track-note">Estude de graça nas trilhas do Microsoft Learn e use as avaliações práticas gratuitas antes de pagar o exame.</p>
+            <p class="track-note">💡 Estude com as trilhas gratuitas do Microsoft Learn e use as avaliações práticas antes de pagar o exame.</p>
           </article>
           <article class="track track-aws">
             <h3>Trilha AWS (Amazon)</h3>
             <ol class="track-steps">
-              <li><strong>CLF-C02</strong> — Cloud Practitioner: visão geral da nuvem, cobrança e segurança.</li>
-              <li><strong>SAA-C03</strong> — Solutions Architect Associate: arquiteturas seguras, resilientes e otimizadas.</li>
-              <li><strong>DVA-C02</strong> — Developer Associate ou <strong>SOA-C02</strong> — SysOps Administrator, conforme seu perfil.</li>
-              <li><strong>SAP-C02</strong> — Solutions Architect Professional: arquiteturas complexas multi-conta.</li>
-              <li><strong>Specialties</strong> — Data Analytics, Security, ML, conforme a carreira escolhida.</li>
+              <li><strong>CLF-C02</strong> — Cloud Practitioner: visão geral, segurança, cobrança e tecnologia. Sem pré-requisito.</li>
+              <li><strong>SAA-C03</strong> — Solutions Architect Associate: arquiteturas seguras, resilientes e otimizadas para custo.</li>
+              <li><strong>DVA-C02</strong> (Developer) ou <strong>SOA-C02</strong> (SysOps), conforme seu perfil.</li>
+              <li><strong>SAP-C02</strong> — Solutions Architect Professional: multi-conta e migrações complexas.</li>
+              <li><strong>Specialties</strong>: Security, Data Analytics, ML — conforme a carreira.</li>
             </ol>
-            <p class="track-note">Use a AWS Skill Builder (inclui os exames de prática oficiais) e monte laboratórios na camada gratuita.</p>
+            <p class="track-note">💡 Use a AWS Skill Builder para os exames de prática oficiais e monte labs na camada gratuita.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ===================== QUIZ ===================== -->
+    <!-- =================== QUIZ =================== -->
     <section id="quiz" class="section">
       <div class="wrap">
-        <h2>Quiz: teste seus conhecimentos</h2>
-        <p class="section-intro">Perguntas no estilo dos exames, cobrindo Azure, AWS e conceitos gerais de nuvem.</p>
-        <div class="quiz-panel" id="quiz-panel">
-          <div class="quiz-meta">
-            <span id="quiz-progress-text">Pergunta 1</span>
-            <span id="quiz-score-text">Acertos: 0</span>
+        <div class="section-header">
+          <span class="section-tag">🧠 Quiz</span>
+          <h2>Teste seus conhecimentos</h2>
+          <p class="section-intro">
+            Questões no estilo dos exames reais, cobrindo Azure, AWS e conceitos gerais de nuvem.
+          </p>
+        </div>
+
+        <div class="quiz-wrap">
+          <div class="quiz-panel">
+            <div class="quiz-meta">
+              <div class="quiz-progress-wrap">
+                <div class="quiz-progress-label" id="quiz-progress-text">Pergunta 1 de 12</div>
+                <div class="quiz-progress-track">
+                  <div class="quiz-progress-fill" id="quiz-progress-fill" style="width:8%"></div>
+                </div>
+              </div>
+              <div class="quiz-score-badge" id="quiz-score-text">Acertos: 0</div>
+            </div>
+            <div id="quiz-body"></div>
+            <div class="quiz-actions">
+              <button class="btn btn-primary" id="quiz-next" hidden>Próxima →</button>
+              <button class="btn btn-ghost" id="quiz-restart" hidden>↺ Recomeçar</button>
+            </div>
           </div>
-          <div id="quiz-body"><!-- renderizado via JS --></div>
-          <div class="quiz-actions">
-            <button class="btn btn-primary" id="quiz-next" hidden>Próxima pergunta</button>
-            <button class="btn btn-ghost" id="quiz-restart" hidden>Recomeçar</button>
-          </div>
+
+          <aside class="quiz-sidebar">
+            <div class="quiz-info-card">
+              <h4>💡 Dica de estudo</h4>
+              <p class="quiz-tip">Leia a explicação de cada resposta — entender o porquê vale mais do que memorizar a resposta certa.</p>
+            </div>
+            <div class="quiz-info-card">
+              <h4>📋 Exames cobertos</h4>
+              <p class="quiz-tip">AZ-900 · AZ-104 · CLF-C02 · SAA-C03 e conceitos gerais de nuvem (IaaS, PaaS, SaaS, HA, DR).</p>
+            </div>
+            <div class="quiz-info-card">
+              <h4>🎯 Meta</h4>
+              <p class="quiz-tip">≥ 80% de acertos no quiz indica que você está no ritmo dos exames reais, que costumam pedir 70%.</p>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
+
   </main>
 
-  <!-- ===================== LOGIN ===================== -->
+  <!-- =================== MODAL DE LOGIN =================== -->
   <div class="modal-overlay" id="auth-modal" hidden>
     <div class="modal" role="dialog" aria-modal="true" aria-labelledby="auth-title">
-      <button type="button" class="modal-close" id="auth-close" aria-label="Fechar">×</button>
+      <button type="button" class="modal-close" id="auth-close" aria-label="Fechar">✕</button>
 
       <div class="modal-brand">
         <span class="modal-brand-icon">☕</span>
         <span class="modal-brand-name">Cloud<strong>CoffeeStudy</strong></span>
       </div>
       <h2 id="auth-title">Acesse sua conta</h2>
-      <p class="modal-sub">Entre para salvar seu progresso por conta. Funciona sem login também.</p>
+      <p class="modal-sub">Entre para salvar seu progresso de estudos por usuário. O site funciona sem login também.</p>
 
-      <!-- Botões sociais -->
       <div class="social-login">
-
-        <!-- Google: renderizado pelo SDK GSI quando Client ID estiver configurado -->
         <div id="google-signin-btn" class="google-btn-container"></div>
-
-        <!-- Fallback demo (visível enquanto GOOGLE_CLIENT_ID não estiver configurado) -->
         <button type="button" class="btn-social btn-social-google" id="btn-google-demo">
           <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
             <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
@@ -247,21 +347,17 @@
           </svg>
           Continuar com Google
         </button>
-
-        <!-- LinkedIn — requer backend; link para perfil como alternativa -->
         <a class="btn-social btn-social-linkedin"
-           href="https://www.linkedin.com/login" target="_blank" rel="noopener"
-           title="Login com LinkedIn requer servidor. Clique para acessar o LinkedIn.">
+           href="https://www.linkedin.com/login" target="_blank" rel="noopener">
           <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path fill="#0A66C2" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            <path fill="#fff" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
           </svg>
           Continuar com LinkedIn
           <span class="social-badge">↗ abre LinkedIn</span>
         </a>
-
       </div>
 
-      <div class="auth-divider"><span>ou use e-mail</span></div>
+      <div class="auth-divider"><span>ou entre com e-mail</span></div>
 
       <div class="auth-tabs">
         <button type="button" class="tab active" data-auth-tab="login">Entrar</button>
@@ -273,74 +369,92 @@
           <input type="email" id="login-email" placeholder="voce@email.com" autocomplete="username" required />
         </label>
         <label>Senha
-          <input type="password" id="login-pass" placeholder="Sua senha" autocomplete="current-password" required />
+          <input type="password" id="login-pass" placeholder="••••••••" autocomplete="current-password" required />
         </label>
-        <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+        <button type="submit" class="btn btn-primary btn-block">Entrar na conta</button>
         <p class="auth-error" id="login-error" hidden></p>
       </form>
 
       <form id="auth-form-register" class="auth-form" hidden novalidate>
-        <label>Nome
+        <label>Nome completo
           <input type="text" id="reg-name" placeholder="Seu nome" required />
         </label>
         <label>E-mail
           <input type="email" id="reg-email" placeholder="voce@email.com" autocomplete="username" required />
         </label>
         <label>Senha (mínimo 4 caracteres)
-          <input type="password" id="reg-pass" autocomplete="new-password" required />
+          <input type="password" id="reg-pass" placeholder="••••••••" autocomplete="new-password" required />
         </label>
-        <button type="submit" class="btn btn-primary btn-block">Criar conta</button>
+        <button type="submit" class="btn btn-primary btn-block">Criar minha conta</button>
         <p class="auth-error" id="register-error" hidden></p>
       </form>
 
       <p class="auth-note">
-        🔒 Login Google usa OAuth real (Google Identity Services). LinkedIn OAuth exige
-        servidor — o botão abre o LinkedIn para você entrar lá. Login local salva dados
-        apenas neste navegador.
+        🔒 Google usa OAuth real. LinkedIn abre a página de login do LinkedIn.
+        Conta local salva dados apenas neste navegador com senha em hash SHA-256.
       </p>
     </div>
   </div>
 
+  <!-- =================== FOOTER =================== -->
   <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
-        <div class="footer-brand">
-          <span class="footer-logo">☕ CloudCoffeeStudy</span>
+        <div>
+          <div class="footer-logo">
+            <span class="footer-logo-mark">☕</span>
+            <span>Cloud<span class="footer-logo-accent">CoffeeStudy</span></span>
+          </div>
           <p class="footer-desc">
-            Portal de estudos para certificações Azure e AWS. Consulte os domínios dos
-            exames, compare serviços equivalentes e treine com o quiz.
+            Portal gratuito de estudos para certificações de nuvem Azure e AWS.
+            Consulte os domínios dos exames, compare serviços e treine com o quiz.
           </p>
+          <div class="footer-social">
+            <a class="footer-social-link" href="https://github.com/alexandrekapete/CloudCoffeeStudy" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+            </a>
+            <a class="footer-social-link" href="https://www.linkedin.com/in/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
         </div>
-        <div class="footer-links">
-          <strong>Conteúdo oficial</strong>
-          <a href="https://learn.microsoft.com/pt-br/credentials/" target="_blank" rel="noopener">Microsoft Learn</a>
-          <a href="https://aws.amazon.com/certification/" target="_blank" rel="noopener">AWS Certification</a>
-          <a href="https://learn.microsoft.com/pt-br/credentials/certifications/azure-fundamentals/" target="_blank" rel="noopener">AZ-900</a>
-          <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/" target="_blank" rel="noopener">Cloud Practitioner</a>
+
+        <div>
+          <span class="footer-col-title">Documentação oficial</span>
+          <div class="footer-links">
+            <a href="https://learn.microsoft.com/pt-br/credentials/" target="_blank" rel="noopener">Microsoft Learn ↗</a>
+            <a href="https://aws.amazon.com/certification/" target="_blank" rel="noopener">AWS Certification ↗</a>
+            <a href="https://aka.ms/AZ900-StudyGuide" target="_blank" rel="noopener">Guia AZ-900 ↗</a>
+            <a href="https://aka.ms/AZ104-StudyGuide" target="_blank" rel="noopener">Guia AZ-104 ↗</a>
+            <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/" target="_blank" rel="noopener">CLF-C02 ↗</a>
+            <a href="https://aws.amazon.com/certification/certified-solutions-architect-associate/" target="_blank" rel="noopener">SAA-C03 ↗</a>
+          </div>
         </div>
-        <div class="footer-links">
-          <strong>Navegar</strong>
-          <a href="#comparativo">Azure x AWS</a>
-          <a href="#certificacoes">Certificações</a>
-          <a href="#servicos">Serviços equivalentes</a>
-          <a href="#trilha">Trilha de estudo</a>
-          <a href="#quiz">Quiz</a>
+
+        <div>
+          <span class="footer-col-title">Navegar</span>
+          <div class="footer-links">
+            <a href="#comparativo">☁ Azure x AWS</a>
+            <a href="#certificacoes">🏆 Certificações</a>
+            <a href="#servicos">🔍 Serviços</a>
+            <a href="#trilha">🗺 Trilha</a>
+            <a href="#quiz">🧠 Quiz</a>
+          </div>
         </div>
       </div>
+
+      <hr class="footer-divider" />
+
       <div class="footer-bottom">
-        <p>
+        <p class="footer-copy">
           ☕ <strong>CloudCoffeeStudy</strong> foi criado <strong>sem fins lucrativos</strong>,
-          apenas para fins de aprendizado e apoio à comunidade de estudantes de nuvem.
-          Nenhum conteúdo substitui a documentação oficial dos fornecedores.
+          apenas para fins de <strong>aprendizado</strong> e apoio à comunidade de estudantes de nuvem.
+          Nenhum conteúdo substitui a documentação oficial da
+          <a href="https://learn.microsoft.com/pt-br/credentials/" target="_blank" rel="noopener">Microsoft</a> ou da
+          <a href="https://aws.amazon.com/certification/" target="_blank" rel="noopener">Amazon</a>.
+          Azure e AWS são marcas registradas de seus respectivos proprietários.
         </p>
-        <p class="footer-disclaimer">
-          Os domínios e pesos dos exames podem mudar entre versões. Sempre confirme nas
-          páginas oficiais da
-          <a href="https://learn.microsoft.com/pt-br/credentials/" target="_blank" rel="noopener">Microsoft Learn</a>
-          e da
-          <a href="https://aws.amazon.com/certification/" target="_blank" rel="noopener">AWS Certification</a>
-          antes de agendar seu exame.
-        </p>
+        <span class="footer-badge">☕ Feito com café &amp; aprendizado</span>
       </div>
     </div>
   </footer>
