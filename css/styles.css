@@ -817,6 +817,85 @@ th.col-aws   { color: var(--aws); }
 .provider-local  { background: var(--azure); color: #fff; }
 
 /* ===================================================================
+   NATAL 🎄
+   =================================================================== */
+
+/* Banner natalino no topo */
+#xmas-banner {
+  position: relative; z-index: 101;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 9px 48px 9px 20px;
+  background: linear-gradient(90deg, #0d4a1a, #1a6b2a, #0d4a1a);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.82rem; font-weight: 600; color: #d4f5d4;
+  text-align: center; flex-wrap: wrap;
+}
+#xmas-banner-close {
+  position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+  background: none; border: none; color: rgba(255,255,255,0.5);
+  cursor: pointer; font-size: 0.9rem; padding: 4px 6px;
+  transition: color 0.2s;
+}
+#xmas-banner-close:hover { color: #fff; }
+
+/* Canvas neve de fundo */
+#snow-bg { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.site-header, main, footer { position: relative; z-index: 1; }
+
+/* Canvas neve no modal */
+#xmas-canvas {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  pointer-events: none; z-index: 0;
+}
+
+/* Flocos decorativos animados */
+.xmas-flakes { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 1; }
+.flake {
+  position: absolute; color: rgba(255,255,255,0.6); font-size: 1rem;
+  animation: snowfall linear infinite;
+}
+.f1 { left: 10%; animation-duration: 6s;  animation-delay: 0s;   font-size: 1.1rem; }
+.f2 { left: 25%; animation-duration: 8s;  animation-delay: 1s;   font-size: 0.8rem; }
+.f3 { left: 40%; animation-duration: 7s;  animation-delay: 2s;   font-size: 1rem;   }
+.f4 { left: 55%; animation-duration: 9s;  animation-delay: 0.5s; font-size: 0.9rem; }
+.f5 { left: 70%; animation-duration: 6.5s;animation-delay: 1.5s; font-size: 1.1rem; }
+.f6 { left: 82%; animation-duration: 8.5s;animation-delay: 3s;   font-size: 0.75rem;}
+.f7 { left: 15%; animation-duration: 7.5s;animation-delay: 2.5s; font-size: 0.85rem;}
+.f8 { left: 60%; animation-duration: 6s;  animation-delay: 4s;   font-size: 1rem;   }
+@keyframes snowfall {
+  0%   { top: -20px; opacity: 0.8; transform: rotate(0deg) translateX(0); }
+  50%  { opacity: 1; transform: rotate(180deg) translateX(10px); }
+  100% { top: 100%; opacity: 0; transform: rotate(360deg) translateX(-10px); }
+}
+
+/* Árvore SVG */
+.xmas-tree { width: 110px; margin: 0 auto 12px; position: relative; z-index: 2; }
+.xmas-tree svg { width: 100%; height: auto; filter: drop-shadow(0 4px 20px rgba(34,145,46,0.5)); }
+
+/* Luzes piscantes na árvore */
+.xmas-light { animation: blink 1.5s infinite ease-in-out; }
+.l1 { animation-delay: 0s; }
+.l2 { animation-delay: 0.3s; }
+.l3 { animation-delay: 0.6s; }
+.l4 { animation-delay: 0.9s; }
+.l5 { animation-delay: 1.2s; }
+@keyframes blink { 0%,100%{opacity:0.2} 50%{opacity:1} }
+
+/* Estrela do topo piscando */
+.xmas-star-top { animation: starPulse 2s infinite ease-in-out; transform-origin: center; }
+@keyframes starPulse { 0%,100%{opacity:0.7;} 50%{opacity:1;} }
+
+/* Visual content ajustado */
+.modal-visual-content { position: relative; z-index: 2; text-align: center; }
+.modal-visual-title { font-size: 1.5rem; font-weight: 900; letter-spacing: -0.03em; color: #fff; margin: 0 0 8px; line-height: 1.2; }
+.modal-visual-title span { background: linear-gradient(90deg, var(--azure-light), var(--aws)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.modal-visual-desc { color: rgba(255,255,255,0.65); font-size: 0.84rem; margin: 0 0 16px; line-height: 1.6; }
+.modal-visual-desc strong { color: #fff; }
+.modal-visual-certs { display: flex; flex-wrap: wrap; gap: 5px; justify-content: center; margin-bottom: 16px; }
+.modal-visual-certs span { font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); color: rgba(255,255,255,0.65); }
+.modal-visual-footer { font-size: 0.7rem; color: rgba(255,255,255,0.3); }
+
+/* ===================================================================
    MELHORIAS GERAIS
    =================================================================== */
 

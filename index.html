@@ -48,7 +48,7 @@
         <div class="hero-copy">
           <div class="hero-eyebrow">
             <span class="eyebrow-dot"></span>
-            Portal gratuito de estudos
+            🎄 Boas festas! Portal gratuito de estudos
           </div>
           <h1>Prepare-se para<br>
             <span class="azure-word">Azure</span> &amp;
@@ -343,21 +343,56 @@
   <div class="modal-overlay" id="auth-modal" hidden>
     <div class="modal modal-split" role="dialog" aria-modal="true" aria-labelledby="auth-title">
 
-      <!-- Lado esquerdo: visual natalino/temático -->
+      <!-- Lado esquerdo: visual natalino -->
       <div class="modal-visual">
+
+        <!-- Canvas de neve animada -->
+        <canvas id="xmas-canvas" aria-hidden="true"></canvas>
+
+        <!-- Flocos de neve decorativos -->
+        <div class="xmas-flakes" aria-hidden="true">
+          <span class="flake f1">❄</span><span class="flake f2">❅</span>
+          <span class="flake f3">❆</span><span class="flake f4">❄</span>
+          <span class="flake f5">❅</span><span class="flake f6">❆</span>
+          <span class="flake f7">❄</span><span class="flake f8">❅</span>
+        </div>
+
         <div class="modal-visual-content">
-          <div class="modal-visual-stars" aria-hidden="true">
-            <span class="star s1">✦</span>
-            <span class="star s2">✦</span>
-            <span class="star s3">✦</span>
-            <span class="star s4">✦</span>
-            <span class="star s5">✦</span>
-            <span class="star s6">❄</span>
-            <span class="star s7">❄</span>
+          <!-- Árvore de natal SVG -->
+          <div class="xmas-tree" aria-hidden="true">
+            <svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg">
+              <!-- Estrela do topo -->
+              <text x="60" y="14" text-anchor="middle" font-size="18" class="xmas-star-top">⭐</text>
+              <!-- Triângulos da árvore -->
+              <polygon points="60,18 20,70 100,70" fill="#1a6b2a" opacity="0.95"/>
+              <polygon points="60,38 15,95 105,95" fill="#1d7a30" opacity="0.95"/>
+              <polygon points="60,58 10,118 110,118" fill="#22912e" opacity="0.9"/>
+              <!-- Tronco -->
+              <rect x="52" y="118" width="16" height="18" rx="3" fill="#5c3a1e"/>
+              <!-- Enfeites -->
+              <circle cx="40" cy="58" r="4" fill="#ff4444" opacity="0.9"/>
+              <circle cx="75" cy="62" r="3.5" fill="#ffcc00" opacity="0.9"/>
+              <circle cx="55" cy="52" r="3" fill="#4db2ff" opacity="0.9"/>
+              <circle cx="30" cy="80" r="4" fill="#ffcc00" opacity="0.9"/>
+              <circle cx="85" cy="78" r="3.5" fill="#ff4444" opacity="0.9"/>
+              <circle cx="60" cy="85" r="4" fill="#ff9900" opacity="0.9"/>
+              <circle cx="45" cy="90" r="3" fill="#4db2ff" opacity="0.9"/>
+              <circle cx="75" cy="92" r="3.5" fill="#ff4444" opacity="0.9"/>
+              <circle cx="25" cy="105" r="4" fill="#ff9900" opacity="0.9"/>
+              <circle cx="90" cy="100" r="3.5" fill="#ffcc00" opacity="0.9"/>
+              <circle cx="55" cy="108" r="3" fill="#ff4444" opacity="0.9"/>
+              <circle cx="70" cy="110" r="4" fill="#4db2ff" opacity="0.9"/>
+              <!-- Luzes cintilantes -->
+              <circle cx="50" cy="68" r="2.5" fill="#fffacd" class="xmas-light l1"/>
+              <circle cx="70" cy="75" r="2.5" fill="#fffacd" class="xmas-light l2"/>
+              <circle cx="38" cy="95" r="2.5" fill="#fffacd" class="xmas-light l3"/>
+              <circle cx="82" cy="88" r="2.5" fill="#fffacd" class="xmas-light l4"/>
+              <circle cx="60" cy="100" r="2.5" fill="#fffacd" class="xmas-light l5"/>
+            </svg>
           </div>
-          <div class="modal-visual-logo">☕</div>
+
           <h3 class="modal-visual-title">Cloud<br><span>CoffeeStudy</span></h3>
-          <p class="modal-visual-desc">Prepare-se para as certificações<br><strong>Azure</strong> &amp; <strong>AWS</strong></p>
+          <p class="modal-visual-desc">🎄 Boas festas! Prepare-se para as<br>certificações <strong>Azure</strong> &amp; <strong>AWS</strong></p>
           <div class="modal-visual-certs">
             <span>AZ-900</span>
             <span>AZ-104</span>
@@ -366,8 +401,10 @@
             <span>DVA-C03</span>
           </div>
           <div class="modal-visual-footer">
-            ☕ Gratuito · Sem fins lucrativos
+            ☕ Gratuito · Sem fins lucrativos · 🎁
           </div>
+        </div>
+      </div>
         </div>
       </div>
 
@@ -505,5 +542,6 @@
   <script src="js/data.js"></script>
   <script src="js/auth.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/xmas.js"></script>
 </body>
 </html>
