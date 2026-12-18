@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <!-- Gradiente céu noturno -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#020b18"/>
+      <stop offset="60%" stop-color="#061830"/>
+      <stop offset="100%" stop-color="#0a2a50"/>
+    </linearGradient>
+    <!-- Gradiente neve chão -->
+    <linearGradient id="snow-ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8f4ff"/>
+      <stop offset="100%" stop-color="#c8dff5"/>
+    </linearGradient>
+    <!-- Brilho da lua -->
+    <radialGradient id="moon-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffde0" stop-opacity="1"/>
+      <stop offset="60%" stop-color="#fff9c4" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#fffde0" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Brilho árvore -->
+    <radialGradient id="tree-glow" cx="50%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Filtro brilho luzes -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow-strong">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Céu -->
+  <rect width="400" height="500" fill="url(#sky)"/>
+
+  <!-- Aurora boreal sutil -->
+  <ellipse cx="200" cy="80" rx="220" ry="60" fill="#0d6e4a" opacity="0.08"/>
+  <ellipse cx="150" cy="100" rx="180" ry="45" fill="#0a5a8e" opacity="0.07"/>
+
+  <!-- Estrelas pequenas -->
+  <g fill="#fff" opacity="0.9">
+    <circle cx="30"  cy="30"  r="1.2"/><circle cx="60"  cy="15"  r="0.8"/>
+    <circle cx="90"  cy="40"  r="1"/  ><circle cx="130" cy="20"  r="1.4"/>
+    <circle cx="160" cy="10"  r="0.9"/><circle cx="200" cy="25"  r="1.1"/>
+    <circle cx="240" cy="12"  r="0.7"/><circle cx="280" cy="35"  r="1.3"/>
+    <circle cx="320" cy="18"  r="0.9"/><circle cx="360" cy="28"  r="1"/>
+    <circle cx="380" cy="10"  r="0.8"/><circle cx="50"  cy="60"  r="0.7"/>
+    <circle cx="110" cy="55"  r="1"/  ><circle cx="170" cy="50"  r="0.8"/>
+    <circle cx="230" cy="45"  r="1.2"/><circle cx="300" cy="55"  r="0.9"/>
+    <circle cx="350" cy="45"  r="1.1"/><circle cx="15"  cy="80"  r="0.8"/>
+    <circle cx="75"  cy="90"  r="1"/  ><circle cx="145" cy="75"  r="0.7"/>
+    <circle cx="390" cy="60"  r="0.9"/><circle cx="260" cy="80"  r="1.1"/>
+  </g>
+
+  <!-- Estrelas cintilantes grandes -->
+  <g filter="url(#glow)" opacity="0.95">
+    <text x="40"  y="45"  font-size="10" fill="#fffde0" text-anchor="middle">✦</text>
+    <text x="190" y="35"  font-size="8"  fill="#fffde0" text-anchor="middle">✦</text>
+    <text x="340" y="50"  font-size="12" fill="#fffde0" text-anchor="middle">✦</text>
+    <text x="100" y="30"  font-size="7"  fill="#fffde0" text-anchor="middle">✦</text>
+    <text x="290" y="22"  font-size="9"  fill="#fffde0" text-anchor="middle">✦</text>
+  </g>
+
+  <!-- Lua -->
+  <circle cx="330" cy="65" r="30" fill="url(#moon-glow)" opacity="0.5"/>
+  <circle cx="330" cy="65" r="22" fill="#fffde0" opacity="0.95"/>
+  <circle cx="340" cy="58" r="6"  fill="#fff9b0" opacity="0.4"/>
+  <circle cx="322" cy="70" r="4"  fill="#fff9b0" opacity="0.3"/>
+
+  <!-- Montanhas ao fundo -->
+  <polygon points="0,260 60,160 120,260"   fill="#0a1f3c" opacity="0.9"/>
+  <polygon points="50,260 130,130 210,260" fill="#0c2244" opacity="0.9"/>
+  <polygon points="160,260 250,110 340,260" fill="#0a1f3c" opacity="0.85"/>
+  <polygon points="280,260 360,145 400,260" fill="#0c2244" opacity="0.9"/>
+  <!-- Neve no topo das montanhas -->
+  <polygon points="60,160 50,180 70,180"   fill="#e8f4ff" opacity="0.8"/>
+  <polygon points="130,130 118,155 142,155" fill="#e8f4ff" opacity="0.8"/>
+  <polygon points="250,110 236,138 264,138" fill="#e8f4ff" opacity="0.85"/>
+  <polygon points="360,145 350,168 370,168" fill="#e8f4ff" opacity="0.8"/>
+
+  <!-- Casa aconchegante -->
+  <!-- Corpo da casa -->
+  <rect x="50" y="300" width="100" height="80" rx="4" fill="#1a2a3a"/>
+  <!-- Telhado -->
+  <polygon points="40,300 100,250 160,300" fill="#8b1a1a"/>
+  <!-- Neve no telhado -->
+  <path d="M40,300 Q60,290 80,295 Q100,288 120,293 Q140,287 160,300" fill="#e8f4ff" opacity="0.9" stroke="none"/>
+  <!-- Chaminé -->
+  <rect x="120" y="258" width="18" height="30" rx="2" fill="#5c3a1e"/>
+  <rect x="118" y="255" width="22" height="8"  rx="2" fill="#4a2e18"/>
+  <!-- Fumaça -->
+  <path d="M129,255 Q125,240 130,230 Q135,220 128,208" fill="none" stroke="rgba(200,200,200,0.4)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M133,252 Q138,237 133,226 Q128,215 134,203" fill="none" stroke="rgba(200,200,200,0.3)" stroke-width="2" stroke-linecap="round"/>
+  <!-- Porta -->
+  <rect x="88" y="345" width="24" height="35" rx="3" fill="#2d1a0a"/>
+  <circle cx="109" cy="363" r="2" fill="#c9a227"/>
+  <!-- Janelas com luz amarela -->
+  <rect x="58"  y="315" width="22" height="20" rx="3" fill="#ffe87c" opacity="0.9" filter="url(#glow)"/>
+  <rect x="120" y="315" width="22" height="20" rx="3" fill="#ffe87c" opacity="0.9" filter="url(#glow)"/>
+  <!-- Cruz das janelas -->
+  <line x1="58" y1="325" x2="80" y2="325" stroke="#8b6914" stroke-width="1" opacity="0.5"/>
+  <line x1="69" y1="315" x2="69" y2="335" stroke="#8b6914" stroke-width="1" opacity="0.5"/>
+  <line x1="120" y1="325" x2="142" y2="325" stroke="#8b6914" stroke-width="1" opacity="0.5"/>
+  <line x1="131" y1="315" x2="131" y2="335" stroke="#8b6914" stroke-width="1" opacity="0.5"/>
+
+  <!-- Árvore de Natal grande -->
+  <!-- Brilho atrás da árvore -->
+  <ellipse cx="260" cy="380" rx="70" ry="80" fill="url(#tree-glow)"/>
+  <!-- Camadas da árvore -->
+  <polygon points="260,170 215,250 305,250" fill="#1a5c26"/>
+  <polygon points="260,205 205,295 315,295" fill="#1d6b2d"/>
+  <polygon points="260,245 195,345 325,345" fill="#208030"/>
+  <polygon points="260,285 185,395 335,395" fill="#22912e"/>
+  <!-- Tronco -->
+  <rect x="248" y="395" width="24" height="30" rx="4" fill="#5c3a1e"/>
+  <!-- Neve nas camadas -->
+  <path d="M215,250 Q230,245 245,248 Q260,243 275,247 Q290,243 305,250" fill="#e8f4ff" opacity="0.7"/>
+  <path d="M205,295 Q222,289 240,292 Q260,286 278,291 Q295,287 315,295" fill="#e8f4ff" opacity="0.7"/>
+  <path d="M195,345 Q215,338 235,342 Q260,335 283,340 Q300,336 325,345" fill="#e8f4ff" opacity="0.7"/>
+
+  <!-- Estrela do topo -->
+  <text x="260" y="180" font-size="28" text-anchor="middle" fill="#ffd700" filter="url(#glow-strong)">★</text>
+
+  <!-- Enfeites da árvore -->
+  <g filter="url(#glow)">
+    <!-- Camada 1 -->
+    <circle cx="245" cy="225" r="5" fill="#ff4444"/><circle cx="275" cy="230" r="5" fill="#4db2ff"/>
+    <!-- Camada 2 -->
+    <circle cx="228" cy="270" r="5.5" fill="#ffd700"/><circle cx="258" cy="265" r="5" fill="#ff4444"/>
+    <circle cx="288" cy="272" r="5.5" fill="#ff9900"/>
+    <!-- Camada 3 -->
+    <circle cx="215" cy="318" r="6" fill="#4db2ff"/><circle cx="245" cy="312" r="5.5" fill="#ffd700"/>
+    <circle cx="272" cy="316" r="6" fill="#ff4444"/><circle cx="300" cy="320" r="5.5" fill="#4db2ff"/>
+    <!-- Camada 4 -->
+    <circle cx="205" cy="368" r="6" fill="#ff9900"/><circle cx="232" cy="362" r="5.5" fill="#ff4444"/>
+    <circle cx="260" cy="368" r="6" fill="#ffd700"/><circle cx="287" cy="363" r="5.5" fill="#4db2ff"/>
+    <circle cx="314" cy="370" r="6" fill="#ff9900"/>
+  </g>
+
+  <!-- Luzes de natal (fios) -->
+  <path d="M215,250 Q235,258 255,250 Q275,258 305,250" fill="none" stroke="rgba(255,255,150,0.3)" stroke-width="1"/>
+  <g filter="url(#glow)" opacity="0.95">
+    <circle cx="222" cy="253" r="3" fill="#ffe44d"/>
+    <circle cx="240" cy="257" r="3" fill="#ff8844"/>
+    <circle cx="260" cy="253" r="3" fill="#ffe44d"/>
+    <circle cx="278" cy="257" r="3" fill="#ff4488"/>
+    <circle cx="298" cy="253" r="3" fill="#ffe44d"/>
+    <circle cx="225" cy="298" r="3" fill="#ff4488"/>
+    <circle cx="248" cy="293" r="3" fill="#ffe44d"/>
+    <circle cx="272" cy="295" r="3" fill="#ff8844"/>
+    <circle cx="295" cy="298" r="3" fill="#ffe44d"/>
+  </g>
+
+  <!-- Presentes debaixo da árvore -->
+  <!-- Presente 1 -->
+  <rect x="192" y="382" width="30" height="22" rx="3" fill="#cc2222"/>
+  <rect x="204" y="382" width="6" height="22" fill="#ff4444" opacity="0.5"/>
+  <path d="M192,391 L222,391" stroke="#ffd700" stroke-width="1.5"/>
+  <path d="M201,384 Q207,378 210,382 Q213,378 219,384" fill="#ffd700" stroke="none"/>
+  <!-- Presente 2 -->
+  <rect x="225" y="387" width="26" height="17" rx="3" fill="#1a5eb5"/>
+  <rect x="236" y="387" width="5" height="17" fill="#4db2ff" opacity="0.5"/>
+  <path d="M225,396 L251,396" stroke="#ffd700" stroke-width="1.5"/>
+  <!-- Presente 3 -->
+  <rect x="285" y="383" width="28" height="21" rx="3" fill="#2a7a2a"/>
+  <rect x="297" y="383" width="5" height="21" fill="#44aa44" opacity="0.5"/>
+  <path d="M285,393 L313,393" stroke="#ff4488" stroke-width="1.5"/>
+  <path d="M295,385 Q300,379 302,383 Q305,379 310,385" fill="#ff4488" stroke="none"/>
+
+  <!-- Chão com neve -->
+  <ellipse cx="200" cy="420" rx="210" ry="40" fill="url(#snow-ground)" opacity="0.95"/>
+  <rect x="0" y="415" width="400" height="85" fill="url(#snow-ground)"/>
+  <!-- Ondulação da neve -->
+  <path d="M0,415 Q50,405 100,412 Q150,418 200,410 Q250,402 300,410 Q350,418 400,412 L400,415 L0,415Z" fill="#f0f8ff"/>
+
+  <!-- Flocos caindo -->
+  <g fill="white" opacity="0.7" font-size="12">
+    <text x="20"  y="150">❄</text><text x="80"  y="200">❅</text>
+    <text x="150" y="130">❆</text><text x="200" y="180">❄</text>
+    <text x="310" y="160">❅</text><text x="370" y="140">❆</text>
+    <text x="35"  y="310">❄</text><text x="175" y="290">❅</text>
+    <text x="355" y="280">❆</text>
+  </g>
+
+  <!-- Texto decorativo -->
+  <text x="200" y="460" font-size="13" font-family="Georgia, serif" fill="#4db2ff" text-anchor="middle" font-weight="bold" opacity="0.9">☕ CloudCoffeeStudy</text>
+  <text x="200" y="478" font-size="10" font-family="Georgia, serif" fill="#9fb0ca" text-anchor="middle" opacity="0.8">🎄 Feliz Natal &amp; Próspero Ano Novo</text>
+</svg>
