@@ -26,7 +26,7 @@
   /* CONFIGURAÇÃO — substitua pelos seus IDs reais ao publicar o site    */
   /* ------------------------------------------------------------------ */
   const GOOGLE_CLIENT_ID =
-    "SEU_GOOGLE_CLIENT_ID.apps.googleusercontent.com"; // ← trocar aqui
+    "15532977068-bnibgn5fklljhp8s6794vr9e2hqd4pev.apps.googleusercontent.com";
   const DEMO_MODE = GOOGLE_CLIENT_ID.startsWith("SEU_");
 
   /* ------------------------------------------------------------------ */
