@@ -79,6 +79,25 @@ const CERTIFICATIONS = [
     ]
   },
   {
+    id: "aif",
+    provider: "aws",
+    level: "fundamental",
+    code: "AIF-C01",
+    name: "AWS Certified AI Practitioner",
+    duration: "90 minutos",
+    prereq: "Recomendado Cloud Practitioner",
+    description:
+      "Fundamentos de Inteligência Artificial, Machine Learning e IA Generativa na AWS. Ideal para quem quer entender IA antes de partir para certificações especializadas.",
+    link: "https://aws.amazon.com/certification/certified-ai-practitioner/",
+    domains: [
+      { name: "Fundamentos de IA e ML", weight: "20%" },
+      { name: "Fundamentos de IA generativa", weight: "24%" },
+      { name: "Aplicações de modelos de fundação", weight: "28%" },
+      { name: "Diretrizes de IA responsável", weight: "14%" },
+      { name: "Segurança, conformidade e governança de IA", weight: "14%" }
+    ]
+  },
+  {
     id: "clf",
     provider: "aws",
     level: "fundamental",
